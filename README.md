@@ -14,7 +14,7 @@ A multi-page online store front end (HTML, CSS, Bootstrap, JavaScript) with a PH
 
 ## Backend
 
-`connection.php/connection.php` connects to a local MySQL database named `ecommerce` and registers users:
+The register form posts to `connection.php/connection.php`, which connects to a local MySQL database named `ecommerce` and saves the user:
 
 - prepared statement for the insert, so it is safe from SQL injection
 - passwords are stored hashed with `password_hash`, never as plain text
@@ -34,7 +34,7 @@ CREATE TABLE users (
 
 1. Install XAMPP (or any PHP + MySQL setup) and copy the project into `htdocs`.
 2. Create the `ecommerce` database and the `users` table above.
-3. Open `http://localhost/<folder>/pro.html`.
+3. Open `http://localhost/<folder>/pro.html`. Sign-in is front end only for now.
 
 ## Tech
 
