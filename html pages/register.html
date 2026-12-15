@@ -107,21 +107,16 @@ align-items: center;" class="text-center text-bg-dark">
         </form>
     </main>
 
-    <footer class="lead"> Dsign and developed by <span> 2MJ</span>@ 2024</footer>
+    <footer class="lead"> Designed and developed by <span> 2MJ</span>@ 2024</footer>
 <script>
+    // Basic check before the form is sent to the PHP script
     document.querySelector('.register-form').addEventListener('submit', function(event) {
-    event.preventDefault(); 
-    const username = document.getElementById('name').value;
-    const password = document.getElementById('password').value;
-
-    if (password === '1111') { 
-        alert('Account created successfully!');
-        window.location.href = 'protected.html'; 
-    } else {
-        alert('Something is missing. Please repeat the process.');
-    }
-});
-
+        const password = document.getElementById('password').value;
+        if (password.length < 6) {
+            event.preventDefault();
+            alert('Password must be at least 6 characters.');
+        }
+    });
 </script>
 
 </body>
